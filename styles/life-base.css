@@ -97,9 +97,19 @@ nav a,
     font-size: 1rem;
     text-decoration: none;
     color: rgb(var(--black));
+    padding: 5px;
+}
+
+nav a,
+.season a,
+#enter a {
+    -webkit-tap-highlight-color: transparent;
+    /* remove default light blue rectangle tap highlight for mobile */
+
 }
 
 #enter {
+    display: inline;
     font-family: var(--main-font-family);
     padding: 12px;
     background-color: rgb(var(--orange-yellow));
@@ -113,13 +123,32 @@ nav a,
     font-weight: 700;
 }
 
-.season a {
-    padding: 10px 5px;
-}
-
 nav a:hover,
 #enter a .season a:hover {
     color: rgb(var(--orange-yellow));
+}
+
+nav a:active,
+.season a:active {
+    background-color: rgb(var(--orange-yellow));
+    color: rgb(var(--ivory));
+    border-radius: 6px;
+    padding: 5px;
+}
+
+#enter a:active {
+    background-color: rgb(var(--brown), .8);
+    color: rgb(var(--ivory));
+    border-radius: 6px;
+    padding: 3px;
+}
+
+nav a:focus-visible,
+#enter a:focus-visible,
+.season a:focus-visible {
+    outline: 2px solid rgb(var(--orange-yellow));
+    outline-offset: 2.5px;
+    border-radius: 6px;
 }
 
 .open ul {

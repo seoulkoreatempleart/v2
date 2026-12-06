@@ -17,40 +17,40 @@ hamburgerButton.addEventListener("click", () => {
 const drawings = [
     {
         title: "Joseon Couple Sealing",
-        scripture: "For behold, this is my work and my glory—to bring to pass the immortality and eternal life of man. Moses 1:39",
+        scripture: "the power of the Lamb of God...descended upon...the covenant people of the Lord, who were scattered upon all the face of the earth; and they were armed with righteousness and with the power of God in great glory.  1 Nephi 14:14",
         imgLocation: "images/sealing.webp",
         alt: "Illustration of Joseon era couple waiting for their sealing at the main entrance of the Seoul Korea Temple of the Church of Jesus Christ of Latter-day Saints"
     },
 
     {
         title: "Joseon Families Rejoice!",
-        scripture: "Make a joyful noise unto the Lord, all ye lands. Serve the Lord with gladness: come before his presence with singing. Psalm 100:1-2",
+        scripture: "Make a joyful noise unto the Lord, all ye lands. Serve the Lord with gladness: come before his presence with singing.  Psalm 100:1-2",
         imgLocation: "images/rejoice.webp",
         alt: "Drawing of Joseon families celebrating their performed ordinances at the Seoul Korea Temple of the Church of Jesus Christ of Latter-day Saints",
     },
 
     {
         title: "Joseon Family Waiting",
-        scripture: "I am able to do mine own work; ...For behold, I am God; and I am a God of miracles... 2 Nephi 27:21, 23.",
+        scripture: "I am able to do mine own work; ...For behold, I am God; and I am a God of miracles...  2 Nephi 27:21, 23.",
         imgLocation: "images/wait.webp",
         alt: "A Joseon era family awaits their proxy ordinances at the Seoul Korea Temple of the Church of Jesus Christ of Latter-day Saints",
     },
     {
         title: "Spring at Seoul Temple",
-        scripture: "For behold, this life is the time for men to prepare to meet God; yea, behold the day of this life is the day for men to perform their labors. Alma 34:32",
+        scripture: "For behold, this life is the time for men to prepare to meet God; yea, behold the day of this life is the day for men to perform their labors.  Alma 34:32",
         imgLocation: "images/spring.webp",
         alt: "Illustration of blooming magnolia treese at the Seoul Korea Temple of the Church of Jesus Christ of Latter-day Saints"
     },
     {
         title: "A Joseon Divine Daughter",
-        scripture: "My words are sure and shall not fail. … But all things must come to pass in their time. Doctrine and Covenants 64:31–32",
+        scripture: "My words are sure and shall not fail. … But all things must come to pass in their time.  Doctrine and Covenants 64:31–32",
         imgLocation: "images/sorrow.webp",
         alt: "Drawing of a Joseon era young woman weeps on the grassy plateau outside the Seoul Korea Temple of the Church of Jesus Christ of Latter- day Saints",
     },
 
     {
         title: "Think Celestial!",
-        scripture: "Always be joyful. Never stop praying. Be thankful in all circumstances, for this is God’s will for you who belong to Christ Jesus. Do not stifle the Holy Spirit. 1 Thessalonians 5: 16 - 19 (NLT)",
+        scripture: "Always be joyful. Never stop praying. Be thankful in all circumstances, for this is God’s will for you who belong to Christ Jesus. Do not stifle the Holy Spirit.  1 Thessalonians 5: 16 - 19 (NLT)",
         imgLocation: "images/think.webp",
         alt: "An illustration montage of various perspectives of Seoul Korea Temple of the Church of Jesus Christ of Latter-day Saints surrounding the words, Think Celestial"
     }
