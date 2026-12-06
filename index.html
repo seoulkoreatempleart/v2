@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Home page for A Seoul Temple Life, a site for my photos and illustrations of the Seoul Korea Temple of the Church of Jesus Christ of Latter-day Saints">
+    <meta name="author" content="Sunyoung Irene Yoon">
+    <title>Home | A Seoul Temple Life</title>
+    <link rel="stylesheet" href="styles/life-base.css">
+    <link rel="stylesheet" href="styles/life-large.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@100..900&family=Noto+Serif+KR:wght@200..900&display=swap"
+        rel="stylesheet">
+    <script src="scripts/life.js" defer></script>
+
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            <img src="images/logo-100.webp" alt="A Seoul Temple Life logo" width="100" height="100">
+            <p>A Seoul Temple Life</p>
+        </div>
+        <button aria-label="menu button" id="hamburger"></button>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="photos.html">Photos</a></li>
+                <li><a href="illustrations.html">Illustrations</a></li>
+                <li><a href="directions.html">Directions</a></li>
+
+            </ul>
+        </nav>
+
+    </header>
+    <main>
+        <section class="hero">
+            <!-- <h1 id="hero-purpose">Experience the Seoul Korea Temple through my photos and art and find info about how
+                to get to the temple.</h1> -->
+            <picture>
+                <source srcset="images/hero-rejoice-lrg.webp" media="(min-width:1000px)">
+                <source srcset="images/hero-rejoice-med.webp" media="(min-width:500px)">
+                <img id="hero" src="images/hero-rejoice-sm.webp"
+                    alt="black and white drawing of Seoul Korea Temple with Joseon spirit families" width="400">
+            </picture>
+            <!-- <img id="hero" src="images/hero-med.webp"
+                alt="Seoul Korea Temple of the Church of Jesus Christ of Latter-day Saints" width="500"> -->
+        </section>
+
+        <div id="enter">
+            <a href="photos.html">Enter...</a>
+        </div>
+
+        <h1 id="hero-purpose">Experience the Seoul Korea Temple through my photos and art and find info about how
+            to get to the temple.</h1>
+
+        <section class="scenario">
+            <div id="scenario1">
+                <h2>Discover the seasons...</h2>
+                <p>What does Seoul Korea Temple look like year round?</p>
+            </div>
+
+            <div id="scenario2">
+                <h2>Explore my art...</h2>
+                <p>How I express temple and family history doctrine.</p>
+            </div>
+        </section>
+
+
+    </main>
+    <footer>
+        <p id="currentYear"></p>
+        <p id="lastModified">Last modified:</p>
+    </footer>
+
+</body>
+
+</html>

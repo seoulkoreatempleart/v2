@@ -1,0 +1,115 @@
+@media screen and (min-width: 500px) {
+
+    #hamburger {
+        display: none;
+    }
+
+    .logo p {
+        margin: 0 20px 0 0;
+    }
+
+    nav {
+        align-content: center;
+    }
+
+    ul {
+        max-width: 100%;
+        width: 100%;
+        display: flex;
+        flex-direction: wrap;
+        /* margin: 0 auto; */
+        align-items: center;
+    }
+
+    li {
+        /* display: block;
+        padding: 50px; */
+        flex: 1 1 auto;
+    }
+
+    li a {
+        text-decoration: none;
+    }
+
+
+    .hero {
+        margin: 0 auto;
+        padding: 50px 0;
+        max-width: 60%;
+    }
+
+    #hero {
+        position: relative;
+        text-align: center;
+
+    }
+
+    #hero-purpose {
+        font-size: 1rem;
+        color: rgb(var(--black));
+        font-family: var(--main-font-family);
+        max-width: 90%;
+
+    }
+
+    #enter {
+        position: absolute;
+        top: 540px;
+        right: 275px;
+    }
+
+    .scenario {
+        max-width: 90%;
+        margin: 0 auto;
+        text-align: center;
+        position: flex;
+        flex-direction: row;
+        justify-content: center;
+    }
+
+    .scenario h2 {
+        font-size: .8rem;
+        font-family: var(--secondary-font-family);
+    }
+
+    #scenario1,
+    #scenario2 {
+        /* position: absolute; */
+        font-size: .8rem;
+        max-width: 50%;
+        padding: 10px 30px 30px;
+        background-color: rgb(var(--brown), .95);
+        color: white;
+    }
+
+    /* #scenario2 {
+        top: 740px;
+        right: 150px;
+    } */
+
+    /* #scenario1 {
+        top: 380px;
+        left: 210px;
+    } */
+
+    #illustration-grid,
+    #wide-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(425px, 1fr));
+    }
+
+    #grid,
+    #illustration-grid,
+    #wide-grid {
+        max-width: 1500px;
+        margin: 0 auto 20px;
+    }
+
+    #illustration-grid section,
+    #wide-grid section {
+        width: 420px;
+        height: auto;
+    }
+
+
+}
