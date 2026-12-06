@@ -19,7 +19,7 @@ const templePhotos = [
         month: "May",
         season: "Spring",
         location: "West Sidewalk",
-        quote: "I do not know and cannot explain precisely how and when promised blessings are received. But I do know promised blessings will be received. David A. Bednar",
+        quote: "I do not know and cannot explain precisely how and when promised blessings are received. But I do know promised blessings will be received.  David A. Bednar",
         imgLocation: "images/may-west-sidewalk.webp",
         altText: "West view in May of the Seoul Korea Temple of the Church of Jesus Christ of Latter-day Saints"
     },
@@ -27,7 +27,7 @@ const templePhotos = [
         month: "March",
         season: "Spring",
         location: "Main Entrance",
-        quote: "We can always have hope. Always! The Lord’s promise to us is certain: “He that endureth in faith and doeth my will, the same shall overcome.” President Russell M. Nelson",
+        quote: "We can always have hope. Always! The Lord’s promise to us is certain: “He that endureth in faith and doeth my will, the same shall overcome.”  President Russell M. Nelson",
         imgLocation: "images/march-entrance.webp",
         altText: "View of the main entrance in March, Seoul Korea Temple of the Church of Jesus Christ of Latter-day Saints"
     },
@@ -36,7 +36,7 @@ const templePhotos = [
         month: "June",
         season: "Summer",
         location: "West Sidewalk",
-        quote: "It is His Church with the restored fulness of His doctrine and authority in these latter days. President Dallin H. Oaks",
+        quote: "It is His Church with the restored fulness of His doctrine and authority in these latter days.  President Dallin H. Oaks",
         imgLocation: "images/june-west-sidewalk.webp",
         altText: "View of the approach from the west sidewalk in June, Seoul Korea Temple of the Church of Jesus Christ of Latter-day Saints"
     },
@@ -44,7 +44,7 @@ const templePhotos = [
         month: "August",
         season: "Summer",
         location: "West Side",
-        quote: "“Salvation was, and is, and is to come, in and through the atoning blood of Christ, the Lord Omnipotent.” Mosiah 3:18",
+        quote: "Ordinances of the temple will fill our lives with power and strength available in no other way.  President Nelson",
         imgLocation: "images/august-west-side.webp",
         altText: "View from the west side in August, Seoul Korea Temple of the Church of Jesus Christ of Latter-day Saints"
     },
@@ -52,7 +52,7 @@ const templePhotos = [
         month: "April",
         season: "Spring",
         location: "East",
-        quote: "Hold on to the first article of faith even if something else is uncertain. And while you wait, wait upon the Lord, which includes trusting in His timing as well as in His promises. President Dallin H. Oaks",
+        quote: "Hold on to the first article of faith even if something else is uncertain. And while you wait, wait upon the Lord, which includes trusting in His timing as well as in His promises.  President Dallin H. Oaks",
         imgLocation: "images/april-east.webp",
         altText: "View from the east in April, Seoul Korea Temple of the Church of Jesus Christ of Latter-day Saints"
     },
@@ -60,7 +60,7 @@ const templePhotos = [
         month: "December",
         season: "Winter",
         location: "View From the Driveway",
-        quote: "I urge you to keep the commandments and be true to the covenants so many of you have made to guide you along the covenant path. Never let your secular learning limit your spiritual horizons. President Dallin H. Oaks",
+        quote: "The Savior is in our midst, sometimes personally, frequently through His servants, and always by His Spirit.  President Dallin H. Oaks",
         imgLocation: "images/december-driveway.webp",
         altText: "View from the driveway in Decemeber, Seoul Korea Temple of the Church of Jesus Christ of Latter-day Saints"
     },
@@ -68,7 +68,7 @@ const templePhotos = [
         month: "February",
         season: "Winter",
         location: "Aerial View from the South",
-        quote: "Work to draw closer to Jesus Christ by increasing [your] humility. President Spencer W. Kimball defined humility as “teachableness.” He explained: “Teachableness [is] an ability to realize that all virtues and abilities are not concentrated in one’s self. President Dallin H. Oaks",
+        quote: "Work to draw closer to Jesus Christ by increasing [your] humility. President Spencer W. Kimball defined humility as “teachableness.” He explained: “Teachableness [is] an ability to realize that all virtues and abilities are not concentrated in one’s self.  President Dallin H. Oaks",
         imgLocation: "images/february-aerial.webp",
         altText: "An aerial view in February, Seoul Korea Temple of the Church of Jesus Christ of Latter-day Saints"
     },
@@ -76,7 +76,7 @@ const templePhotos = [
         month: "October",
         season: "Autumn",
         location: "North Side",
-        quote: "Get closer to our Savior, Jesus Christ.... He is the way. Focus on developing your faith in God and the mission of His Son, Jesus Christ. Strong faith requires more than strong desire. It means daily trying, one step at a time, with prayer and scriptural learning. President Dallin H. Oaks",
+        quote: "Strong faith requires more than strong desire. It means daily trying, one step at a time, with prayer and scriptural learning.  President Dallin H. Oaks",
         imgLocation: "images/october-north.webp",
         altText: "North side of the Seoul Korea Temple of the Church of Jesus Christ of Latter-day Saints"
     },
@@ -84,7 +84,7 @@ const templePhotos = [
         month: "March",
         season: "Spring",
         location: "West Side",
-        quote: "We live in the day foretold when righteousness is sent forth out of heaven and truth out of the earth “to sweep the earth as with a flood, [and] to gather out [the] elect from the four quarters of the earth.” President Dallin H. Oaks",
+        quote: "I testify of angels, both the heavenly and the mortal kind. In doing so I am testifying that God never leaves us alone, never leaves us unaided in the challenges that we face.  President Jeffrey R. Holland",
         imgLocation: "images/march-west-side.webp",
         altText: "West view of the Seoul Korea Temple of the Church of Jesus Christ of Latter-day Saints"
     }
