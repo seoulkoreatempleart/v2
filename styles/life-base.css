@@ -105,7 +105,19 @@ nav a,
 #enter a {
     -webkit-tap-highlight-color: transparent;
     /* remove default light blue rectangle tap highlight for mobile */
-    /* transition: color .12s ease, background-color .12s ease; */
+}
+
+nav a:hover,
+.season a:hover {
+    color: rgb(var(--orange-yellow));
+}
+
+nav a:active,
+.season a:active {
+    background-color: rgb(var(--orange-yellow));
+    color: rgb(var(--ivory));
+    border-radius: 6px;
+    padding: 5px;
 }
 
 #enter {
@@ -123,20 +135,16 @@ nav a,
     font-weight: 700;
 }
 
-nav a:hover,
-#enter a .season a:hover {
-    color: rgb(var(--orange-yellow));
+#enter a:hover {
+    color: rgb(var(--brown));
 }
 
-nav a:active,
-.season a:active {
-    background-color: rgb(var(--orange-yellow));
+/* #enter a:active {
     color: rgb(var(--ivory));
-    border-radius: 6px;
-    padding: 5px;
-}
+} */
 
 #enter:active {
+    /* background-color: rgb(var(--brown), .8); */
     border-radius: 6px;
     transform: scale(.90);
 }
