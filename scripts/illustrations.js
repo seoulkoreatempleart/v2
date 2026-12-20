@@ -64,24 +64,45 @@ function createCard(filteredDrawings) {
         let img = document.createElement("img");
         let title = document.createElement("h2");
         let hWindow = document.createElement("div");
+        const closeBtn = document.createElement("button");
+        const scriptureText = document.createElement("p");
+
         hWindow.classList.add("windowContent");
-        title.textContent = `${drawing.title}`;
-        hWindow.textContent = `${drawing.scripture}`;
+
+        closeBtn.type = "button"; // so it's not mistaken for a submit button
+        closeBtn.classList.add("close-btn");
+        closeBtn.setAttribute("aria-label", "Close popup"); // "Close popup" is an accessible name for screen readers
+        closeBtn.textContent = "x";
+
+        // title.textContent = `${drawing.title}`; // not as clean as line 78        
+        title.textContent = drawing.title;
+        scriptureText.textContent = drawing.scripture;
+        // hWindow.textContent = `${drawing.scripture}`;
+
         img.setAttribute("src", drawing.imgLocation);
         img.setAttribute("alt", `${drawing.alt}`);
         img.setAttribute("loading", "lazy");
         // img.setAttribute("width", "275"); moved this to css
         // img.setAttribute("height", "344"); 
+        hWindow.appendChild(closeBtn);
+        hWindow.appendChild(scriptureText);
+
         card.appendChild(img);
         card.appendChild(title);
         card.appendChild(hWindow);
         document.querySelector("#illustration-grid").append(card);
-        card.addEventListener("click", () => {
-            card.classList.toggle("float");
-            console.log("card clicked! current classes on card:", card.className);
 
+        card.addEventListener("click", () => {
+            card.classList.toggle("is-open");
+            console.log("card clicked! current classes on card:", card.className);
         })
-    })
+
+        closeBtn.addEventListener("click", (event) => {
+            event.stopPropagation();
+            card.classList.remove("is-open");
+
+        });
+    });
 };
 
 
@@ -130,7 +151,7 @@ function createCardWide(filteredWide) {
         card.appendChild(hWindow);
         document.querySelector("#wide-grid").append(card);
         card.addEventListener("click", () => {
-            card.classList.toggle("float");
+            card.classList.toggle("is-open");
             // console.log("card clicked! current classes on card:", card.className);
 
         })

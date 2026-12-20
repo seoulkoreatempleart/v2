@@ -34,7 +34,7 @@
 
     .hero {
         margin: 0 auto;
-        padding: 50px 0;
+        padding: 45px 0 15px;
         max-width: 60%;
     }
 
@@ -50,12 +50,6 @@
         font-family: var(--main-font-family);
         max-width: 90%;
 
-    }
-
-    #enter {
-        position: absolute;
-        top: 540px;
-        right: 275px;
     }
 
     .scenario {
@@ -79,8 +73,7 @@
         font-size: .8rem;
         max-width: 33%;
         padding: 10px 20px 20px;
-        background-color: rgb(var(--brown), .95);
-        color: white;
+
     }
 
     /* #scenario2 {

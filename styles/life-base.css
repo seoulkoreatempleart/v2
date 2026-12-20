@@ -120,37 +120,26 @@ nav a:active,
     padding: 5px;
 }
 
-#enter {
-    display: inline;
-    font-family: var(--main-font-family);
-    padding: 12px;
-    background-color: rgb(var(--orange-yellow));
-    /* border: 2.5px solid rgb(var(--brown), .4); */
-    border-radius: 6px;
+#scenario1:hover,
+#scenario2:hover,
+#scenario3:hover {
+    background-color: rgb(var(--black));
 }
 
-#enter a {
+#scenario1:active,
+#scenario2:active,
+#scenario3:active {
+    background-color: rgb(var(--black));
+}
+
+.scenario a {
     text-decoration: none;
     color: rgb(var(--ivory));
     font-weight: 700;
 }
 
-#enter a:hover {
-    color: rgb(var(--brown));
-}
-
-/* #enter a:active {
-    color: rgb(var(--ivory));
-} */
-
-#enter:active {
-    /* background-color: rgb(var(--brown), .8); */
-    border-radius: 6px;
-    transform: scale(.90);
-}
-
 nav a:focus-visible,
-#enter a:focus-visible,
+.scenario a:focus-visible,
 .season a:focus-visible {
     outline: 2px solid rgb(var(--orange-yellow));
     outline-offset: 2.5px;
@@ -184,7 +173,7 @@ h2 {
 
 .hero {
     margin: 0 auto;
-    padding: 50px 0;
+    padding: 30px 0 10px 20px;
     max-width: 90%;
 }
 
@@ -204,10 +193,10 @@ h2 {
 
 #hero-purpose {
     display: block;
-    padding: 20px 0;
+    padding: 0;
     font-size: .8rem;
     text-align: center;
-    margin: 0 auto;
+    margin: 5px auto 15px;
     font-family: var(--main-font-family);
 
 }
@@ -311,7 +300,8 @@ h2 {
 #scenario3 {
     /* border: 2px solid rgb(var(--orange-yellow), .2); */
     border-radius: 6px;
-    background-color: rgb(var(--ivory));
+    background-color: rgb(var(--brown), .95);
+    color: white;
     font-family: var(--secondary-font-family);
     max-width: 340px;
     margin: 0 auto 5px;
@@ -338,20 +328,36 @@ footer {
     position: relative;
 }
 
-.float .windowContent {
+.is-open .windowContent {
     display: block;
     position: absolute;
-    top: 8em;
+    top: 6em;
     left: 3em;
-    z-index: 10;
+    /* z-index: 10; */
 
+}
+
+.close-btn {
+    position: absolute;
+    top: .2em;
+    right: .4em;
+    /* z-index: 20; */
+    /* need a value higher than z-index for .is-open */
+    background-color: rgb(var(--orange-yellow));
+    cursor: pointer;
+}
+
+.close-btn:active {
+    color: rgb(var(--ivory));
 }
 
 .windowContent {
     display: none;
+    position: relative;
+    /* for .close-btn inside popup */
     max-width: 90%;
     max-height: auto;
-    padding: 5px;
+    padding: 15px 5px 5px;
     background-color: rgb(var(--orange-yellow), .8);
     border: rgb(var(--orange-yellow));
     color: rgb(var(--black));

@@ -121,15 +121,25 @@ function createCard(filteredPhotos) {
         let season = document.createElement("p");
         let location = document.createElement("p");
         let hWindow = document.createElement("div");
+        const closeBtn = document.createElement("button");
+        const quoteText = document.createElement("p");
+
         hWindow.classList.add("windowContent");
-        month.textContent = `${photo.month}`;
-        hWindow.textContent = `${photo.quote}`;
+
+        closeBtn.type = "button";
+        closeBtn.classList.add("close-btn");
+        closeBtn.setAttribute("aria-label", "Close popup");
+        closeBtn.textContent = "x";
+
+        // month.textContent = `${photo.month}`;
+        month.textContent = photo.month;
+        quoteText.textContent = photo.quote;
+        // hWindow.textContent = `${photo.quote}`;
         // season.textContent = `Season: ${photo.season}`;
         location.textContent = `Location: ${photo.location}`;
+
         img.setAttribute("src", photo.imgLocation);
-
         img.setAttribute("alt", `Temple of the Church of Jesus Christ of Latter-day Saints`);
-
         img.setAttribute("loading", "lazy");
         img.setAttribute("width", "275");
         img.setAttribute("height", "275");
@@ -138,11 +148,19 @@ function createCard(filteredPhotos) {
         // card.appendChild(season);
         card.appendChild(location);
         card.appendChild(hWindow);
+        hWindow.appendChild(closeBtn);
+        hWindow.appendChild(quoteText);
+
         document.querySelector("#grid").append(card);
 
         card.addEventListener("click", () => {
-            card.classList.toggle("float");
+            card.classList.toggle("is-open");
             console.log("card clicked! current classes on card:", card.className);
+        })
+
+        closeBtn.addEventListener("click", (event) => {
+            event.stopPropagation();
+            card.classList.remove("is-open");
         })
     })
 };
