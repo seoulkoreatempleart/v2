@@ -33,7 +33,7 @@ header {
     font-size: 20px;
     margin-bottom: 5px;
     padding: 10px;
-    border-bottom: 5px solid rgb(var(--brown), 3);
+    border-bottom: 5px solid rgb(var(--brown));
 }
 
 .logo {
@@ -125,7 +125,7 @@ nav a:active,
     font-family: var(--main-font-family);
     padding: 12px;
     background-color: rgb(var(--orange-yellow));
-    border: 2.5px solid rgb(var(--brown), .4);
+    /* border: 2.5px solid rgb(var(--brown), .4); */
     border-radius: 6px;
 }
 
@@ -191,14 +191,14 @@ h2 {
 #hero {
     display: block;
     padding: 5px;
-    /* border-radius: 50%;
-    border: 3px, solid, rgb(var(--orange-yellow), .3);
-    box-shadow: 3px 1px 30px rgb(var(--shadow), .5); */
+    border-radius: 8px;
+    box-shadow: 3px 1px 30px rgb(var(--black), .5);
     align-items: center;
     margin: 0 auto;
     text-align: center;
     width: 100%;
     height: auto;
+    border: thin, solid, rgb(var(--orange-yellow));
 }
 
 
@@ -309,15 +309,14 @@ h2 {
 #scenario1,
 #scenario2,
 #scenario3 {
-    border: 2px solid rgb(var(--orange-yellow), .2);
+    /* border: 2px solid rgb(var(--orange-yellow), .2); */
     border-radius: 6px;
-    background-color: rgb(var(--ivory), .3);
+    background-color: rgb(var(--ivory));
     font-family: var(--secondary-font-family);
     max-width: 340px;
     margin: 0 auto 5px;
     padding: 5px 10px 10px;
     text-align: center;
-
 }
 
 .visits {
