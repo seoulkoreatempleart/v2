@@ -1,10 +1,18 @@
 :root {
     --orange-yellow: 255, 171, 0;
+    --grey: 220, 220, 220;
     --ivory: 222, 222, 222;
     --brown: 93, 65, 24;
     --black: 64, 46, 50;
     --main-font-family: "Noto Sans KR", sans-serif;
     --secondary-font-family: "Noto Serif KR", serif;
+
+    --church-grey: 105, 105, 105;
+    --church-light-grey: 168, 168, 168;
+    --church-blue: 73, 204, 230;
+    --pastel-blue: 232, 243, 254;
+    --warm-ivory: 241, 236, 227;
+    --church-white: 255, 255, 255;
 }
 
 * {
@@ -123,13 +131,14 @@ nav a:active,
 #scenario1:hover,
 #scenario2:hover,
 #scenario3:hover {
-    background-color: rgb(var(--black));
+    background-color: rgb(216, 207, 199);
+    /* soft stone aka warm taupe */
 }
 
 #scenario1:active,
 #scenario2:active,
 #scenario3:active {
-    background-color: rgb(var(--black));
+    background-color: rgb(216, 207, 199, .8);
 }
 
 .scenario a {
@@ -170,6 +179,11 @@ h2 {
     background-color: rgb(var(--alt-pink), .7);
 }
 
+#container {
+    /* background-color: rgb(var(--warm-ivory)); */
+    /* need to find a color */
+    background-image: url("../textures/stone-texture.svg");
+}
 
 .hero {
     margin: 0 auto;
@@ -288,6 +302,7 @@ h2 {
 .scenario {
     display: flex;
     flex-direction: column;
+    margin: 5px;
 }
 
 .scenario h2 {
@@ -300,9 +315,14 @@ h2 {
 #scenario3 {
     /* border: 2px solid rgb(var(--orange-yellow), .2); */
     border-radius: 6px;
-    background-color: rgb(var(--brown), .95);
-    color: white;
+    /* background-color: #E6D7CE; */
+    background-color: #eaeae6;
+    /* background-color: #f7f5f0; */
+
+    /* Warm greige aka light grey-orange rgb(230, 215, 206)*/
+    color: rgb(var(--black));
     font-family: var(--secondary-font-family);
+    border: thin solid rgb(var(--brown));
     max-width: 340px;
     margin: 0 auto 5px;
     padding: 5px 10px 10px;
@@ -317,7 +337,7 @@ h2 {
 
 footer {
     font-size: 12px;
-    margin-top: 17px;
+    margin-top: 5px;
     padding: 10px 0;
     border-top: 2px solid rgb(var(--brown), 3);
 }
